@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Exam App/Exam App.csproj" />
+  <Project Path="ExamApp.Application/ExamApp.Application.csproj" Id="8a46705e-00fd-45fd-a4bb-1f0e7b7aee37" />
+  <Project Path="ExamApp.Domain/ExamApp.Domain.csproj" Id="0c6d45d8-1cc7-4d23-a1e3-e2ad91ea2ebd" />
+  <Project Path="ExamApp.Infrastructure/ExamApp.Infrastructure.csproj" Id="d0cf97c5-3fa0-4f2c-9596-cde68a5aab8b" />
+</Solution>
